@@ -1,0 +1,12 @@
+output:
+  dart:
+    path: lib/jni_bindings.dart
+    structure: single_file
+
+class_path:
+  - android/app/src/main/java
+
+classes:
+  - com.example.jca_crypto_demo.Hashing
+  - com.example.jca_crypto_demo.Hmac
+  - com.example.jca_crypto_demo.AesGcm
